@@ -40,6 +40,7 @@
 # Viikko 5:
 
 * Palautus 5: sunnuntaina 03.12 klo 23.59
+   * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
    * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
    * Viikkoraportti numero 5
    * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
@@ -48,7 +49,6 @@
 # Viikko 6:
 
 * Palautus 6: sunnuntaina 10.12. klo 23.59
-   * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 6
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
