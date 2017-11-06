@@ -15,7 +15,7 @@ Kurssin [telegram-kanava](https://t.me/tkttiralabra).
 Käytän itse melkein pelkästään telegrammia, joten minut saa sieltä varmemmin kiinni.
 
 ## Ohjaus
-* Pääsääntöisesti keskiviikkoisin klo 14-16 luokassa BK107
+* Tiistaisin klo 14-16 luokassa B221
 * Ota yhteyttä sähköpostilla tai telegrammissa jos haluaisit tavata johonkin muuhun aikaan
 * Ohjausaikoihin voi tulla muutoksia
 
