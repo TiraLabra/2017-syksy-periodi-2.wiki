@@ -15,7 +15,7 @@ Kurssin [telegram-kanava](https://t.me/tkttiralabra).
 Käytän itse melkein pelkästään telegrammia, joten minut saa sieltä varmemmin kiinni.
 
 ## Ohjaus
-* Keskiviikkoisin klo 14-16 luokassa B221
+* Keskiviikkoisin klo 14-16 luokassa B221 **HUOM** 22.11 oleva paja on siirretty torstaihin 23.11 klo 16-18 luokkaan BK107
 * Ota yhteyttä sähköpostilla tai telegrammissa jos haluaisit tavata johonkin muuhun aikaan
 * Ohjausaikoihin voi tulla muutoksia
 
