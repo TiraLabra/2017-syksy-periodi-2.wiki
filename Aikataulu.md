@@ -18,7 +18,7 @@
 
 # Viikko 3:
 
-* Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon.
+* Ensimmäiset vertaisarvioinnit jaettiin 22.11. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on 29.11 klo 23.59
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
 * Palautus 3: sunnuntaina 19.11. klo 23.59
