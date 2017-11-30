@@ -28,10 +28,10 @@
     * Testaus: Koodin *kattava* yksikkötestaus.
 
 # Viikko 4:
-* Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
+* Toiset vertaisarvioinnit jaettiin 30.11. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on 7.12 klo 23.59
 
 * Palautus 4: sunnuntaina 26.11 klo 23.59
-    * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
+    * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista, deadline 29.11)
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
     * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
@@ -40,7 +40,7 @@
 # Viikko 5:
 
 * Palautus 5: sunnuntaina 03.12 klo 23.59
-   * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
+   * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista, deadline 7.12)
    * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
    * Viikkoraportti numero 5
    * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
