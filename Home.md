@@ -20,7 +20,7 @@ Käytän itse melkein pelkästään telegrammia, joten minut saa sieltä varmemm
 * Ohjausaikoihin voi tulla muutoksia
 
 ## Demotilaisuus
-Ilmoitetaan kurssin edetessä.
+Maanataina 11.12 klo 12-14 luokassa B222
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
